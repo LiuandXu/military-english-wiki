@@ -226,3 +226,48 @@
 ## 本章小结
 
 本讲系统介绍了军事车队护送（convoy）的英语表达和操作程序。首先明确了车队的基本参数（最多20辆、30-60 km/h、50米车距、武装搭档组）。在交通与路况部分，学习了 ETD/ETA、start point、reporting point、release point 等关键术语，并通过路线描述听力练习掌握了方向指引的表达。车队组织部分详细讲解了三大要素（前卫警戒组、本队、后卫警戒组）和武装车辆配置原则（前车武装、后车在敌对区武装、中间左右交替警戒侧翼）。车队简报部分提供了完整的简报模板和参考范例。最后，学习了四种突发事件（伏击、事故、故障、检查站）的处置程序，特别是故障处置的优先级和CASEVAC无线电请求的通信要素。
+
+---
+
+## 单词表
+
+| 序号 | 英文 | 词性 | 中文释义 |
+|:---:|------|:---:|------|
+| 1 | assets | n. | 资产；资源 |
+| 2 | alternate route | n. | 备用路线 |
+| 3 | APC (Armored Personnel Carrier) | n. | 装甲人员输送车 |
+| 4 | armed | adj. | 武装的 |
+| 5 | armored | adj. | 装甲的 |
+| 6 | breakdown | n. | （车辆或机器的）故障；抛锚 |
+| 7 | CCI (Convoy Commander) | n. | 车队指挥官 |
+| 8 | civilian | n./adj. | 平民；民用的 |
+| 9 | contingency | n. | 突发事件 |
+| 10 | convoy | n./v. | 车队；护航 |
+| 11 | CP (Check Point) | n. | 检查站/关卡 |
+| 12 | crossroad | n. | 十字路口 |
+| 13 | curve | n. | 弯道 |
+| 14 | DC (Deputy Commander) | n. | 副指挥官 |
+| 15 | debrief | n./v. | 情况汇报；行动后汇报 |
+| 16 | escort | n./v. | 护送；护卫；护航队；护卫者 |
+| 17 | ETA (Estimated Time of Arrival) | n. | 预计到达时间 |
+| 18 | ETD (Estimated Time of Departure) | n. | 预计出发时间 |
+| 19 | formation | n. | 队形 |
+| 20 | halt | v./n. | 停止；立定 |
+| 21 | hostile | adj. | 敌方的；怀有敌意的 |
+| 22 | humanitarian | adj. | 人道主义的 |
+| 23 | invade | v. | 入侵 |
+| 24 | junction | n. | 交叉路口 |
+| 25 | OP (Observation Post) | n. | 监视哨；观察站 |
+| 26 | overwatch position | n. | 掩护阵地 |
+| 27 | reporting point | n. | 报告点 |
+| 28 | ROE (Rules of Engagement) | n. | 交战规则 |
+| 29 | roundabout | n. | 环岛 |
+| 30 | RP (Release Point) | n. | 分流点 |
+| 31 | scout group | n. | 侦察组 |
+| 32 | shipment | n. | 运送 |
+| 33 | signpost | n. | 指示牌 |
+| 34 | SP (Start Point) | n. | 出发点 |
+| 35 | strip map | n. | 带状图 |
+| 36 | tactic | n. | 策略；战术 |
+
+> 共 36 词

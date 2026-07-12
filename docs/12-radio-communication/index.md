@@ -209,3 +209,39 @@ Prowords (Procedure Words) 是无线电通信中的标准程序用语，用于�
 ## 本章小结
 
 本讲介绍了军事无线电通信的基础知识，涵盖六个核心主题：(1) 军事通信方式的历史演变（古代烽火/锣鼓/飞鸽到现代电报/电话/无线电/网络/卫星）；(2) 北约音标字母表(NATO Phonetic Alphabet)26个代码词；(3) 无线电数字特殊发音规则；(4) 军事时间(Zulu Time)的四位数字表示法和转换规则；(5) 日期时间组(DTG)的格式和解析方法；(6) 呼号、程序用语和无线电检查的基本概念。重点掌握军事字母表、数字发音、时间转换和DTG格式，为后续无线电通信实操奠定基础。
+
+---
+
+## 单词表
+
+| 序号 | 英文 | 词性 | 中文释义 |
+|:---:|------|:---:|------|
+| 1 | callsign | n. | 无线电通联呼号 |
+| 2 | clear | adj. | 音质清晰 |
+| 3 | comply | v. | 服从；顺从 |
+| 4 | dismount | v. | 下车 |
+| 5 | distorted | adj. | 声音失真 |
+| 6 | dog tag | n. | 狗牌（指美军佩戴在脖子上的身份识别牌） |
+| 7 | figures | n. | 数字 |
+| 8 | good | adj. | 信号好 |
+| 9 | grid | n. | 坐标网格 |
+| 10 | interference | n. | 信号有干扰 |
+| 11 | intermittent | adj. | 信号时有时无 |
+| 12 | KIA (Killed in Action) | abbr. | 阵亡 |
+| 13 | loud | adj. | 信号强 |
+| 14 | military alphabet | n. | 军用字母表 |
+| 15 | nothing heard | phr. | 听不见 |
+| 16 | misinterpretation | n. | 误解 |
+| 17 | radio communication | n. | 无线电通联规范用语 |
+| 18 | radio check | n. | 电台检查 |
+| 19 | radio net | n. | 无线电通信网络 |
+| 20 | readable | adj. | 可以听清 |
+| 21 | readability | n. | 接收音质 |
+| 22 | receive | v. | 接收 |
+| 23 | signal | n. | 信号 |
+| 24 | SITREP (Situation Report) | n. | 军情报告 |
+| 25 | transmit | v. | （无线电等信号的）播送；发送 |
+| 26 | unreadable / not readable | adj. | 听不清 |
+| 27 | weak | adj. | 信号弱 |
+
+> 共 27 词

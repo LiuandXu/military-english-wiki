@@ -175,3 +175,53 @@ Q5: 以下哪项**不是**维和士兵训练的重点？
 ## 本章小结
 
 本讲系统介绍了联合国维和行动。首先通过维和人员五大职责（保护平民、监督停火、排雷、支持选举、促进人权）引出维和行动的多维特征。历史部分以时间线展示从1945年联合国成立、1948年第一个维和任务UNTSO、1956年第一支武装维和部队UNEF，到冷战结束后维和空前扩展，再到2000年代多维维和兴起的演变过程。当前行动部分列举了11个维和任务区及其主要任务。对比部分区分了传统维和（军事观察、监督停火）与多维维和（综合军事、警察、文职手段）。最后通过中国维和数据（50,000+人员、25个任务）和维和训练内容（野外生存、巡逻、爆炸物检查，不含进攻战术）展示了中国对联合国维和的重要贡献。
+
+---
+
+## 单词表
+
+| 序号 | 英文 | 词性 | 中文释义 |
+|:---:|------|:---:|------|
+| 1 | alleviate | v. | 缓解；缓和 |
+| 2 | ambivalence | n. | 矛盾情绪；正反感情并存 |
+| 3 | armistice | n. | （正式的）停战协定 |
+| 4 | blemish | n. | 瑕疵；污点 |
+| 5 | Blue Berets | n. | 蓝色贝雷帽；维和部队 |
+| 6 | Buffer Zone | n. | 缓冲区；中立区 |
+| 7 | ceasefire | n. | （较正式的）停火协议 |
+| 8 | configuration | n. | 布局；构造；配置 |
+| 9 | consent | n./v. | 同意 |
+| 10 | deficiency | n. | 缺乏 |
+| 11 | demining | n. | 扫雷 |
+| 12 | disarmament | n. | 裁军；缴械 |
+| 13 | information | n. | 情报信息 |
+| 14 | geopolitical | adj. | 地缘政治的 |
+| 15 | impartiality | n. | 公正 |
+| 16 | inactivity | n. | 不作为 |
+| 17 | interim | adj. | 临时的；暂时的 |
+| 18 | landmine | n. | 地雷 |
+| 19 | legality | n. | 合法性；合理性 |
+| 20 | leverage | n. | 影响力；手段 |
+| 21 | mandate | n. | 授权；委任 |
+| 22 | mediation | n. | 调解；斡旋 |
+| 23 | mission | n. | 使命 |
+| 24 | multidimensional | adj. | 多层面的 |
+| 25 | mine clearance | n. | 扫雷；排雷 |
+| 26 | neutrality | n. | 中立 |
+| 27 | ordnance | n. | 军械；军火 |
+| 28 | peacekeeping | n. | 维和行动 |
+| 29 | proportionate | adj. | 成比例的；相称的；适当的 |
+| 30 | reconciliation | n. | 和解；复交 |
+| 31 | referendum | n. | 全民公投 |
+| 32 | refugee | n. | 难民；避难者 |
+| 33 | regime | n. | 政权 |
+| 34 | rehabilitation | n. | 复原；恢复；修复 |
+| 35 | sideline | n. | 边线 |
+| 36 | spillover | n. | 溢出；外溢 |
+| 37 | supervise | v. | 监督 |
+| 38 | truce | n. | （非正式的、短期的）停战（或停火） |
+| 39 | UN Charter | n. | 联合国宪章 |
+| 40 | United Nations Peacekeeping Operation (UNPKO) | n. | 联合国维和行动 |
+| 41 | withdrawal | n. | 撤出 |
+
+> 共 41 词

@@ -210,3 +210,51 @@ C-A-T（Combat Application Tourniquet）使用五步：
 ## 本章小结
 
 本讲为战场搜救（CSAR）的第一部分，聚焦伤员后送和战场急救。首先明确了 CSAR 的定义——利用航空器、水面舰艇和专业救援队在战争或非战争军事行动中搜救遇险人员。随后系统学习了常见伤情分类（12种）、急救三目标（Three Ps）和 ABCDE 初步评估流程。在急救包部分，详细列出了 IFAK 的15项标准物品。急救处置部分涵盖了烧伤、蛇咬伤、严重出血和止血带（C-A-T）使用的具体操作步骤。最后系统学习了心肺复苏（CPR）的六步操作法和按压参数标准（30:2比例、深度和频率按年龄区分）。
+
+---
+
+## 单词表
+
+| 序号 | 英文 | 词性 | 中文释义 |
+|:---:|------|:---:|------|
+| 1 | arterial | adj. | 动脉的 |
+| 2 | allergy | n. | 过敏；敏感 |
+| 3 | automated external defibrillator | n. | 自动体外除颤器 |
+| 4 | band | n. | 段；带；带状物 |
+| 5 | bandage | n. | 绷带 |
+| 6 | blood agent | n. | 血液毒剂 |
+| 7 | cardiac arrest | n. | 心脏骤停 |
+| 8 | Cardiopulmonary Resuscitation (CPR) | n. | 心肺复苏术 |
+| 9 | Casualty Evacuation (CASEVAC) | n. | 伤员后送 |
+| 10 | chest seal | n. | 胸部密封贴；胸封 |
+| 11 | clammy | adj. | 湿冷的；粘湿的 |
+| 12 | circulation | n. | 血液循环 |
+| 13 | clip | n. | 夹子 |
+| 14 | combat | n. | 战斗 |
+| 15 | compression | n. | 胸部按压 |
+| 16 | deprivation | n. | 贫困；匮乏；剥夺 |
+| 17 | deterioration | n. | 恶化 |
+| 18 | disposable | adj. | 一次性的 |
+| 19 | displace | v. | 移动；转移 |
+| 20 | evacuate | v. | 撤离；疏散 |
+| 21 | first aid | n. | 急救 |
+| 22 | fracture | n. | 断裂；骨折 |
+| 23 | gauze | n. | 纱布 |
+| 24 | hoist | n./v. | 升降机；吊起 |
+| 25 | infrared strobes | n. | 红外频闪灯 |
+| 26 | kit | n. | 成套工具；装备包 |
+| 27 | Medical Evacuation (MEDEVAC) | n. | 医疗后送 |
+| 28 | Nasopharyngeal Airway (NPA) | n. | 鼻咽导气管 |
+| 29 | onset | n. | （尤指不好事情的）开始；发作 |
+| 30 | rod | n. | 棒；杆 |
+| 31 | shrapnel | n. | 弹片；榴霰弹 |
+| 32 | spasm | n. | 痉挛；抽搐 |
+| 33 | splint | n. | （固定断骨的）夹板 |
+| 34 | Standard Operating Procedure (SOP) | n. | 标准操作程序；标准作业程序 |
+| 35 | strap | n. | 带子；皮带 |
+| 36 | surgical gloves | n. | 外科手套；手术手套；医用手套 |
+| 37 | tourniquet | n. | 止血带 |
+| 38 | trauma | n. | 创伤；外伤；损伤 |
+| 39 | ventilator | n. | 人工呼吸机 |
+
+> 共 39 词

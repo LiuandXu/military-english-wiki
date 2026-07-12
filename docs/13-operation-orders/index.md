@@ -227,3 +227,42 @@
 ## 本章小结
 
 本讲系统介绍了军事命令的基本概念、类型和SMEAC五段式格式。命令定义为上级向下级传达的书面、口头或信号指令。三种核心战斗命令为OPORD（作战命令）、WARNO（预先号令）和FRAGO（碎片命令）。SMEAC格式包括态势、任务、执行、行政后勤、指挥通信五段，通过排级OPORD实例详细展示了各段内容。语言特征强调"清晰简洁"和"Who-What-Where-Why"任务句公式。简报部分通过听力练习训练学员理解友军情况、火力小组任务分配、战术队形变化和后勤保障安排。
+
+---
+
+## 单词表
+
+| 序号 | 英文 | 词性 | 中文释义 |
+|:---:|------|:---:|------|
+| 1 | ambush | n./v. | 伏击 |
+| 2 | ammo | n. | 弹药；军人 |
+| 3 | area of responsibility | n. | 责任区 |
+| 4 | assault position | n. | 冲锋出发阵地 |
+| 5 | attachment | n. | 配属部队 |
+| 6 | attack position | n. | 进攻出发阵地 |
+| 7 | chow | n. | 食物 |
+| 8 | CO (Commanding Officer) | n. | 指挥官 |
+| 9 | combat order | n. | 战斗命令 |
+| 10 | commander's intent | n. | 指挥官意图 |
+| 11 | concept of operations | n. | 作战概念 |
+| 12 | consolidate | v. | 巩固；加强 |
+| 13 | consolidated | adj. | 巩固的 |
+| 14 | coordinated | adj. | 协调一致的 |
+| 15 | corpsman | n. | 医护兵；卫生兵 |
+| 16 | counterattack | n./v. | 反击；反攻 |
+| 17 | detachment | n. | 分遣部队 |
+| 18 | disrupt | v. | 扰乱；破坏 |
+| 19 | enveloped | adj. | 被包围的 |
+| 20 | fire team | n. | 火力小组 |
+| 21 | flank | n. | 侧翼；侧面 |
+| 22 | fragmentary order | n. | 补充命令 |
+| 23 | gear | n. | 装备；服装 |
+| 24 | gunnery sergeant | n. | 枪炮军士 |
+| 25 | harassing attack | n. | 袭扰攻击 |
+| 26 | inflict | v. | 使遭受；使承受 |
+| 27 | instruction | n. | 指令 |
+| 28 | insurgent | n. | 叛乱分子 |
+| 29 | line of departure | n. | 起始线；出发线 |
+| 30 | main effort | n. | 主攻部队 |
+
+> 共 30 词

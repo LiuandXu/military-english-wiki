@@ -213,3 +213,46 @@
 ## 本章小结
 
 本讲系统介绍了巡逻的三个方面。巡逻基础部分定义了巡逻的概念（小股部队从大部队派出执行特定任务后返回），并展示了六种巡逻类型（战斗、侦察、安全、清剿、固定、人道主义护送）。巡逻准备部分详细图解了个人装备（MICH头盔、IOTV背心、FILBE背包等）和巡逻命令的SMEAC格式，通过Recce Patrol Order实例训练听力理解。巡逻通信部分重点训练无线电通话标准程序（Over/Out/Roger/Send），以及巡逻中的状态报告和情况处置。最后通过火力组长简报任务，综合运用SMEAC格式和战术术语进行实战演练。
+
+---
+
+## 单词表
+
+| 序号 | 英文 | 词性 | 中文释义 |
+|:---:|------|:---:|------|
+| 1 | ammo pouch | n. | 弹药袋 |
+| 2 | assault | n./v. | 攻击或袭击（敌方阵地） |
+| 3 | breakdown | n. | （机器的）故障 |
+| 4 | bunker | n. | 掩体；地堡；碉堡 |
+| 5 | canteen | n. | 水壶 |
+| 6 | compromise | v./n. | 失密；泄密；暴露 |
+| 7 | covert | adj. | 隐秘的 |
+| 8 | dead reckoning | n. | 航位推算法 |
+| 9 | detect | v. | 发现；探测 |
+| 10 | discretion | n. | 谨慎；慎重 |
+| 11 | dispatch | n./v. | 派遣 |
+| 12 | distress signal | n. | 遇险求救信号；遇险信号 |
+| 13 | emplacement | n. | 炮火掩体；炮位（座） |
+| 14 | extract | v. | 撤出（作战区域）；撤离 |
+| 15 | first aid kit | n. | 急救包 |
+| 16 | flak vest | n. | 防弹背心 |
+| 17 | folding shovel | n. | 折叠铲 |
+| 18 | fortification | n. | 防御工事 |
+| 19 | harass | v. | 屡次骚扰（敌人） |
+| 20 | infiltration | n. | 渗透 |
+| 21 | litter | n. | 担架 |
+| 22 | man | v. | 保卫（防御工事） |
+| 23 | neutralize | v. | （在军事或秘密行动中）消除威胁；摧毁 |
+| 24 | overrun | v. | 占领 |
+| 25 | oversee | v. | 监督；管理 |
+| 26 | patrol pack | n. | 巡逻背包 |
+| 27 | raid | n./v. | 袭击 |
+| 28 | ration | n. | 口粮；给养 |
+| 29 | reinforce | v. | 增援 |
+| 30 | rotate | v. | 轮流；轮换；轮岗 |
+| 31 | sustain | v. | 作战保障；战斗保障 |
+| 32 | synchronize | v. | 同步；协调 |
+| 33 | vigilance | n. | 警惕；警戒 |
+| 34 | webbing | n. | 背带；挂带 |
+
+> 共 34 词

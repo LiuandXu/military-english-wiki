@@ -240,3 +240,38 @@
 ## 本章小结
 
 本讲系统介绍了军事演习的英语表达。首先通过中国参与的多个军演案例引入主题，然后梳理了军演的历史演变（从18世纪队列训练到当代高技术对抗）。在形式分类部分，详细列出了12种演习类型缩写（LOGEX, TTX, FTX, CPX等），并通过TTX（美国军官评论）、CPX（第10山地师战备验证）和联合演习（蓝剑-2023、金眼镜蛇-2024）三个典型案例加深理解。核心内容是描述联合军事演习的六维度框架（名称、参与方、时间、地点、内容、军种），以和平使命系列演习为范例进行了详细分析。最后通过6组翻译练习巩固了军演相关词汇和表达，并讨论了未来军演在无人系统、AI等技术驱动下的演变趋势。
+
+---
+
+## 单词表
+
+| 序号 | 英文 | 词性 | 中文释义 |
+|:---:|------|:---:|------|
+| 1 | amphibious exercise | n. | 两栖演习 |
+| 2 | anti-tank drill | n. | 反坦克演习 |
+| 3 | Blue Sword 2025 | n. | 蓝剑2025 |
+| 4 | catastrophe | n. | 灾难 |
+| 5 | Cobra Gold 2024 | n. | 黄金眼镜蛇2024 |
+| 6 | combined training exercise | n. | 多国合成训练演习 |
+| 7 | command post exercise | n. | 指挥所演习 |
+| 8 | Counter-Terrorism Field Training Exercise 2025 | n. | 反恐实弹演习2025 |
+| 9 | cyber exercise | n. | 网络演习 |
+| 10 | drill | n. | 训练；操练 |
+| 11 | Eagle Strike 2024 | n. | 雄鹰突击2024 |
+| 12 | field training exercise | n. | 野战训练演习 |
+| 13 | fire coordination exercise | n. | 火力协调演习 |
+| 14 | hedging strategy | n. | 对冲策略 |
+| 15 | joint exercise | n. | 联合军演 |
+| 16 | logistics exercise | n. | 后勤演习 |
+| 17 | map exercise | n. | 地图推演 |
+| 18 | masquerade | n./v. | 伪装；掩饰 |
+| 19 | mobilize | v. | 调动 |
+| 20 | METT-TC (Mission, Enemy, Troops, Terrain and Time Available) | n. | 作战任务、敌军、军力、地形和时间 |
+| 21 | Peace Angel 2023 | n. | 和平天使2023 |
+| 22 | Pure Homeland 2023 | n. | 净土2023 |
+| 23 | staff exercise | n. | 参谋人员演习 |
+| 24 | situational exercise | n. | 情景训练演习 |
+| 25 | tabletop exercise | n. | 桌面推演 |
+| 26 | The 10th Mountain Division | n. | 第10山地师 |
+
+> 共 26 词

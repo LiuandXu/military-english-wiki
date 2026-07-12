@@ -203,3 +203,44 @@
 ## 本章小结
 
 本讲系统介绍了军事地图判读的四大核心技能。地形特征部分通过等高线原理和拳头记忆法讲解五种主要地形（Hill、Ridge、Valley、Saddle、Depression）。地形符号部分区分了不同道路类型的图上表示方法，并训练用纸条测量地图距离的实操技能。网格参考系统重点掌握"Right and Up"读图规则，通过四位坐标定位网格方格。部署图部分以UNIFIL黎巴嫩维和行动为案例，展示了如何在实际军事行动中阅读和使用部署图、重要事件图和战斗工程兵图。
+
+---
+
+## 单词表
+
+| 序号 | 英文 | 词性 | 中文释义 |
+|:---:|------|:---:|------|
+| 1 | accommodate | v. | 使适应；顺应 |
+| 2 | bluff | n. | 悬崖 |
+| 3 | contour line | n. | 等高线 |
+| 4 | coordinate | v. | 协调；使协调 |
+| 5 | draw | n. | 山坳 |
+| 6 | depression | n. | 洼地 |
+| 7 | elevation | n. | 海拔 |
+| 8 | entangle | v. | 使卷入（植物/自己）缠绕 |
+| 9 | hard duty | n. | 重负荷 |
+| 10 | hill | n. | 小山 |
+| 11 | horizontal | adj. | 水平的；与地平线平行的 |
+| 12 | improved road | n. | 铺装路面 |
+| 13 | intermittent stream | n. | 间歇性溪流 |
+| 14 | latitude | n. | 纬度 |
+| 15 | legend | n. | 图例 |
+| 16 | longitude | n. | 经度 |
+| 17 | marsh | n. | 沼泽 |
+| 18 | MGRS (Military Grid Reference System) | n. | 军事网格坐标系统 |
+| 19 | orchard | n. | 果园 |
+| 20 | plot | v. | 绘制；标出 |
+| 21 | precipitous | adj. | 陡峭的；险峻的 |
+| 22 | relief | n. | 地形 |
+| 23 | ridge | n. | 山脊 |
+| 24 | saddle | n. | 鞍部 |
+| 25 | spur | n. | 山嘴 |
+| 26 | swamp | n. | 沼泽 |
+| 27 | temporize | v. | 顺应时势；迎合潮流；拖延；耽搁 |
+| 28 | terrain | n. | 地形 |
+| 29 | topographic | adj. | 地形的 |
+| 30 | valley | n. | 山谷 |
+| 31 | vertical | adj. | 垂直的；直立的 |
+| 32 | woods | n. | 树林 |
+
+> 共 32 词
