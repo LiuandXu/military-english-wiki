@@ -1,0 +1,15 @@
+# Build output
+site/
+
+# PDF page images (intermediate artifacts)
+pdf_images/
+raw_output/
+
+# Python
+__pycache__/
+*.pyc
+manifest.json
+
+# OS
+.DS_Store
+Thumbs.db

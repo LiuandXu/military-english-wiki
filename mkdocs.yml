@@ -1,0 +1,107 @@
+site_name: 军事英语 Wiki
+site_description: 新时代军事英语教程学习笔记
+site_url: ""
+repo_name: LiuandXu/military-english-wiki
+repo_url: https://github.com/LiuandXu/military-english-wiki
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.action.edit
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: 切换暗色
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: 切换亮色
+  font:
+    text: Noto Sans SC
+    code: JetBrains Mono
+
+extra_javascript:
+  - assets/js/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - assets/js/mermaid.js?v=1
+
+extra_css:
+  - assets/css/extra.css
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_div_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - admonition
+  - pymdownx.keys
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+
+plugins:
+  - search
+
+nav:
+  - 首页: index.md
+  - U01 兵种与勤务:
+    - 1.1 Arms and Services: 01-arms-and-services/index.md
+  - U02-03 军衔与军服:
+    - 2.1 Military Ranks: 02-03-military-ranks-and-uniform/index.md
+  - U04 军事组织:
+    - 4.1 Military Organization: 04-military-organization/index.md
+  - U05-06 司令部:
+    - 5.1 Headquarters: 05-06-headquarters/index.md
+  - U07 武器装备:
+    - 7.1 Military Equipment: 07-military-equipment/index.md
+    - 7.2 Military Technology: 07-military-equipment/7-2.md
+  - U09 军事教育:
+    - 9.1 Military Education: 09-military-education/index.md
+  - U10 军事训练:
+    - 10.1 Military Training: 10-military-training/index.md
+  - U11 军用地图:
+    - 11.1 Military Map Reading: 11-military-map-reading/index.md
+  - U12 无线电通信:
+    - 12.1 Radio Communication (1): 12-radio-communication/index.md
+    - 12.2 Radio Communication (2): 12-radio-communication/12-2.md
+  - U13 作战命令:
+    - 13.1 Operation Orders: 13-operation-orders/index.md
+  - U14 战场搜救:
+    - 14.1 CSAR (1): 14-csar/index.md
+    - 14.2 CSAR (2): 14-csar/14-2.md
+  - U15 巡逻:
+    - 15.1 Patrol: 15-patrol/index.md
+  - U16 护送:
+    - 16.1 Convoy: 16-convoy/index.md
+  - U17 军事演习:
+    - 17.1 Military Exercises: 17-military-exercises/index.md
+  - U19 联合国维和:
+    - 19.1 UN Peacekeeping Operations: 19-un-peacekeeping-operations/index.md

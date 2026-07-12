@@ -1,0 +1,27 @@
+/* 隐藏侧边栏页面级 H3 标题 */
+.md-nav--primary > .md-nav__list > .md-nav__item > .md-nav > .md-nav__list
+  > .md-nav__item--active > .md-nav > .md-nav__list {
+  display: none;
+}
+
+/* 顶部标签缩字号 */
+.md-tabs__link { font-size: 0.7rem; }
+.md-tabs__item { padding-left: 0.15rem; padding-right: 0.15rem; }
+
+/* 词云样式 */
+.sp-wordcloud {
+  text-align: center;
+  padding: 1rem 0;
+  line-height: 1.8;
+}
+.sp-wordcloud span {
+  display: inline-block;
+  margin: 0 0.3rem;
+  color: var(--md-primary-fg-color);
+}
+.sp-xxxl { font-size: 2rem; font-weight: 700; }
+.sp-xxl  { font-size: 1.6rem; font-weight: 600; }
+.sp-xl   { font-size: 1.3rem; font-weight: 600; }
+.sp-l    { font-size: 1.1rem; font-weight: 500; }
+.sp-m    { font-size: 0.95rem; font-weight: 400; }
+.sp-s    { font-size: 0.8rem; font-weight: 400; opacity: 0.7; }
